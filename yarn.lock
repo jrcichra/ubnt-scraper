@@ -48,9 +48,9 @@ aws-ssl-profiles@^1.1.2:
   integrity sha512-NZKeq9AfyQvEeNlN0zSYAaWrmBffJh3IELMZfRpJVWgrpEbtEpnjvzqBPf+mxoI287JohRDoa+/nsfqqiZmF6g==
 
 basic-ftp@^6.2.1:
-  version "6.2.6"
-  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.6.tgz#84905c94db0e10415c9ba4ce61b30bc38875905a"
-  integrity sha512-0EjZCaodOz6yiokv2JA1VyKGNdGxULZ+GGlPgG9tm4d+T/bHtX1hUch8CumDneBfpIbiSdn7TaCGwpM+gwsOlw==
+  version "6.2.8"
+  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.8.tgz#2229b6ac6c98f37a7b19fb48cf5fab187e975617"
+  integrity sha512-LSrBgbjPkOP/C3UxYDFajpp9SI3A2TdXIl7LpUDDvHXwo6BCXLWBYQijkOKKLDdBFZxGSsxf+x+lD05/9MrL+w==
 
 camelcase@5.0.0:
   version "5.0.0"
@@ -187,9 +187,9 @@ hasown@^2.0.3:
     function-bind "^1.1.2"
 
 iconv-lite@^0.7.3:
-  version "0.7.3"
-  resolved "https://registry.yarnpkg.com/iconv-lite/-/iconv-lite-0.7.3.tgz#84ee12f963e7de50bc01a13e160a078b3b0f415f"
-  integrity sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==
+  version "0.7.4"
+  resolved "https://registry.yarnpkg.com/iconv-lite/-/iconv-lite-0.7.4.tgz#d158bdba5360b9aabfb4c56049d33c23686b539b"
+  integrity sha512-JIWRI772uq3lLY2dGXobofJrNapseScFiTWtnDpC4PP+QnoFjP6AFx0xgTofV5NWnK8U3ZxapTj7HV6jOumurA==
   dependencies:
     safer-buffer ">= 2.1.2 < 3.0.0"
 
@@ -216,9 +216,9 @@ is-property@^1.0.2:
   integrity sha512-Ks/IoX00TtClbGQr4TWXemAnktAQvYB7HzcCxDGqEZU6oCmb2INHuOoKxbtR+HFkmYWBKv/dOZtGRiAjDhj92g==
 
 js-yaml@^4.3.2:
-  version "4.3.2"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.2.tgz#8e44fb14a2643c59726bb15787b5f1512cb3d3fb"
-  integrity sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.4.0.tgz#f42f1d2ba888ba8ef90a121bc67c1c15164af778"
+  integrity sha512-ueUSLMLi98L0BDVu8LWRVFEfiveX33Y6X6OWk8opyvsJ+6SIYeRjipZfhCAbLEab4MYqn++ZVz/4JVaAE0aWAA==
   dependencies:
     argparse "^2.0.1"
 
@@ -288,9 +288,9 @@ ms@2.1.2:
   integrity sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==
 
 mysql2@^3.9.8:
-  version "3.26.0"
-  resolved "https://registry.yarnpkg.com/mysql2/-/mysql2-3.26.0.tgz#ff90a7001cd91e921b3fdb6aef942e84ec6b72ae"
-  integrity sha512-zM3GPCWL1gHvOr+9IWoYxKLTWGQlY1n+m1lTRClgXp6IN+xcSpoZC+XMJbH3i+0ZRZPxCIxbPjn2uuVpGO90Hg==
+  version "3.27.0"
+  resolved "https://registry.yarnpkg.com/mysql2/-/mysql2-3.27.0.tgz#9271e3e61333d8c610eb241e9b03cf2099b5d875"
+  integrity sha512-KpQtTHxL5zxnAgkxeTGxqD7IJozLIXleWLXw814ic07jY/+1N6r2CFjdvzdwGmN8hmKRbkFzWSPigEhpubliLw==
   dependencies:
     aws-ssl-profiles "^1.1.2"
     generate-function "^2.3.1"
@@ -361,9 +361,9 @@ resolve@^1.20.0:
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
 sql-escaper@^1.10.0:
-  version "1.10.1"
-  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.1.tgz#6cace55048acd67353bf1d9daa424b0cb253e163"
-  integrity sha512-NEyIQEAoIx5y2g5dsNvGdiVGpZce6PlGKusOF4dEYEZhZCLNrrKTBOFdUBLufCiun7mXwgyUd65jwsj1NRHBDg==
+  version "1.10.6"
+  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.6.tgz#245bc02a89c92dc0acc59d89697205a319ac0276"
+  integrity sha512-ayQ91lFQje78cQMzDTJnJiFIQ3qP/VCKOhvIobRibXZ1jKdkRdi9Wvwa+iecG3dXjvB3L3Fce9SVBSTiQppYLA==
 
 string-width@^7.0.0, string-width@^7.2.0:
   version "7.2.0"
